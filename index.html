@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Francesca Ray</title>
+
+  <style>
+    :root {
+      --bg-overlay: rgba(20, 50, 30, 0.82);
+      --button-bg: #14532d;
+      --button-hover: #166534;
+      --accent-pink: #f472b6;
+      --accent-bright: #ec4899;
+      --text-main: #ffffff;
+      --text-soft: #fce7f3;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      color: var(--text-main);
+
+      /* 🌷 TULIP BACKGROUND */
+      background: url('https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1600&q=80')
+        no-repeat center center fixed;
+
+      background-size: cover;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: auto;
+      padding: 40px 25px;
+      text-align: center;
+      background: var(--bg-overlay);
+      border-radius: 18px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.6);
+    }
+
+    .profile-photo {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 4px solid var(--accent-pink);
+      margin-bottom: 20px;
+      box-shadow: 0 0 18px rgba(0,0,0,0.45);
+    }
+
+    .intro {
+      font-size: 1.15em;
+      margin-bottom: 30px;
+      color: var(--text-soft);
+      line-height: 1.6;
+    }
+
+    .section-header h1 {
+      font-size: 1.45em;
+      margin: 40px 0 20px;
+      border-bottom: 2px solid var(--accent-pink);
+      display: inline-block;
+      padding-bottom: 6px;
+      color: var(--accent-pink);
+    }
+
+    .links-container {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: center;
+    }
+
+    .button {
+      background-color: var(--button-bg);
+      color: white;
+      padding: 14px 22px;
+      text-decoration: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      width: 85%;
+      max-width: 350px;
+      font-weight: bold;
+      border: 1px solid transparent;
+    }
+
+    .button:hover {
+      background-color: var(--button-hover);
+      border: 1px solid var(--accent-bright);
+      transform: translateY(-2px);
+    }
+
+    .slidedown {
+      display: none;
+      margin-top: -4px;
+      text-align: left;
+      border-radius: 10px;
+      padding: 18px;
+      background-color: rgba(10,30,20,0.92);
+      width: 85%;
+      max-width: 520px;
+    }
+
+    .description h2 {
+      margin-top: 0;
+      color: var(--accent-bright);
+    }
+
+    .description p {
+      color: var(--text-soft);
+      line-height: 1.6;
+      margin-bottom: 12px;
+    }
+
+    .external-link {
+      color: var(--accent-pink);
+      font-weight: bold;
+      text-decoration: underline;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 0.85em;
+      margin-top: 30px;
+      color: var(--text-soft);
+    }
+
+    @media (max-width: 600px) {
+      .button, .slidedown {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <img src="mygradphoto.jpeg"
+       alt="Francesca Ray"
+       class="profile-photo"
+       onerror="this.src='gradphoto.jpeg'">
+
+  <div class="intro">
+    I'm <strong>Francesca Ray</strong>, a Communication major, hiking enthusiast,
+    and someone who hopes to travel to every continent in the world.
+    Welcome to my personal media portfolio.
+  </div>
+
+  <div class="section-header">
+    <h1>My Work</h1>
+  </div>
+
+  <div class="links-container">
+
+    <div class="button toggle">Blog Post</div>
+    <div class="slidedown">
+      <div class="description">
+        <h2>The Dark Side of Wellness Culture</h2>
+        <p>
+          Read more to learn about wellness culture, how unrealistic standards
+          can create negativity, and what people can do to combat that pressure
+          while learning to live more peacefully.
+        </p>
+        <a href="https://medium.com/@francesca22_48703/the-dark-side-of-wellness-culture-517da38fae7d"
+           class="external-link"
+           target="_blank">
+           Read Blog
+        </a>
+      </div>
+    </div>
+
+    <div class="button toggle">Video</div>
+    <div class="slidedown">
+      <div class="description">
+        <h2>Easy & Healthy College Recipe</h2>
+        <p>
+          A quick and healthy recipe video for busy college students looking for
+          affordable meals that are simple to make.
+        </p>
+        <a href="https://youtube.com/shorts/yNatp2QSeQc?feature=share"
+           class="external-link"
+           target="_blank">
+           Watch Video
+        </a>
+      </div>
+    </div>
+
+    <div class="button toggle">Podcast</div>
+    <div class="slidedown">
+      <div class="description">
+        <h2>How VT Students Consume Different Forms of Media</h2>
+        <p>
+          This podcast explores how Virginia Tech students across grade levels
+          consume media and how habits differ by age and experience.
+        </p>
+        <a href="https://soundcloud.com/francesca-321212539/vtandmediapodcast-4_7_26-10-50?si=bfd78e1ae9ab439dac14519166121c0e&utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing"
+           class="external-link"
+           target="_blank">
+           Listen to Podcast
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section-header">
+    <h1>About Me</h1>
+  </div>
+
+  <div class="links-container">
+    <a href="https://www.linkedin.com/in/francescaray04"
+       class="button"
+       target="_blank">
+       View My LinkedIn
+    </a>
+  </div>
+
+</div>
+
+<div class="footer">
+  <p>© Francesca Ray 2026 • Personal Portfolio Website</p>
+</div>
+
+<script>
+const buttons = document.querySelectorAll('.toggle');
+
+buttons.forEach(button => {
+  button.addEventListener('click', () => {
+    const content = button.nextElementSibling;
+
+    if (content.style.display === "block") {
+      content.style.display = "none";
+    } else {
+      document.querySelectorAll('.slidedown').forEach(item => {
+        item.style.display = "none";
+      });
+      content.style.display = "block";
+    }
+  });
+});
+</script>
+
+</body>
+</html>
